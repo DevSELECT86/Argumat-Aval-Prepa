@@ -19,16 +19,6 @@ Application Windows Forms (.NET Framework 4.7.2) pour préparer et classer autom
 - Visual Studio 2022/2026 (ou MSBuild compatible)
 - .NET Framework 4.7.2 Developer Pack
 
-## Build
-
-1. Ouvrir la solution `Argumat Aval Prépa.sln` dans Visual Studio.
-2. Sélectionner la configuration (`Debug` ou `Release`).
-3. Compiler la solution.
-
-L’exécutable est généré dans :
-
-- `Argumat Aval Prépa/bin/Debug/`
-- `Argumat Aval Prépa/bin/Release/`
 
 ## Utilisation
 
@@ -50,13 +40,3 @@ Exemple :
 - Le traitement effectue une **copie** (pas un déplacement physique des fichiers source).
 - Les fichiers de même nom dans la destination sont **remplacés**.
 - Vérifier les droits d’accès en écriture sur le dossier bibliothèque avant exécution.
-
-## Structure du projet
-
-- `Argumat Aval Prépa/Form1.cs` : logique principale de copie/classement.
-- `Argumat Aval Prépa/Form1.Designer.cs` : interface utilisateur WinForms.
-- `Argumat Aval Prépa/Program.cs` : point d’entrée de l’application.
-
-## Auteur
-
-- Romu pour Steco Ind. (octobre 2025)
