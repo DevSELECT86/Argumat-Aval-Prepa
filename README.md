@@ -1,6 +1,6 @@
 # Argumat Aval Prépa v1.7
 
-![Capture d'écran de l'application](<Capture d'écran 2026-11-29 221729.png>)
+![Capture d'écran de l'application](<AAP>)
 
 Application Windows Forms (.NET Framework 4.7.2) pour préparer et classer automatiquement des fichiers techniques dans une bibliothèque.
 
